@@ -1,0 +1,44 @@
+[
+  {
+    "userId": 4,
+    "productId": 3,
+    "name": "Nike Sportswear Club (Navy)",
+    "price": 70,
+    "size": null
+  },
+  {
+    "userId": 4,
+    "productId": 3,
+    "name": "Nike Sportswear Club (Navy)",
+    "price": 70,
+    "size": "XL"
+  },
+  {
+    "userId": 3,
+    "productId": 3,
+    "name": "Nike Sportswear Club (Navy)",
+    "price": 70,
+    "size": null
+  },
+  {
+    "userId": 3,
+    "productId": 3,
+    "name": "Nike Sportswear Club (Navy)",
+    "price": 70,
+    "size": "M"
+  },
+  {
+    "userId": 2,
+    "productId": 1,
+    "name": "Dri-FIT Max90 (Black)",
+    "price": 55,
+    "size": "S"
+  },
+  {
+    "userId": 2,
+    "productId": 1,
+    "name": "Dri-FIT Max90 (Black)",
+    "price": 55,
+    "size": "M"
+  }
+]

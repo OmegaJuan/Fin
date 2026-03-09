@@ -1,0 +1,58 @@
+/************* MY ORDERS PAGE *************/
+
+.my-orders {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.my-orders h1 {
+  margin-bottom: 30px;
+}
+
+/* Order card */
+
+.order-card {
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+}
+
+/* Order status */
+
+.order-status {
+  font-weight: bold;
+}
+
+.order-status.pending {
+  color: orange;
+}
+
+.order-status.shipped {
+  color: blue;
+}
+
+.order-status.delivered {
+  color: green;
+}
+
+/* Table */
+
+.order-card table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+.order-card th,
+.order-card td {
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+  text-align: left;
+}
+
+.order-card th {
+  font-weight: 600;
+}

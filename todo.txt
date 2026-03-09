@@ -1,0 +1,18 @@
+Commit Order
+
+First
+    .ejs .css .js
+Aiw
+    /src/types
+    /src/models
+    /data/.json
+Rain
+    /src/app.ts
+    /src/routes
+    /src/controllers
+    /src/middleware
+
+
+    .ejs
+    .json
+    
